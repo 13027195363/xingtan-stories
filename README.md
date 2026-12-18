@@ -11,7 +11,7 @@
 ## 目录结构
 
 ```
-novel/
+xingtan-stories/
 ├── README.md                  # 本文件：合集总览
 ├── LICENSE                    # 许可协议
 ├── CONTRIBUTING.md            # 反馈与贡献指南
@@ -57,8 +57,8 @@ novel/
 ## 本地使用
 
 ```bash
-git clone https://github.com/<你的用户名>/novel.git
-cd novel
+git clone https://github.com/13027195363/xingtan-stories.git
+cd xingtan-stories
 ```
 
-> 将 `<你的用户名>` 换成你的 GitHub 账号；仓库名可自定，如 `novel`、`fan-fiction-collection`。
+也可以用 SSH：`git clone git@github.com:13027195363/xingtan-stories.git`。不想 clone 的话，直接在 GitHub 网页上点进任意章节 `.md` 文件就能读。
