@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-18T10:10:38.759Z",
+  "preferences": {
+    "favoriteGenres": [
+      "穿越",
+      "历史架空"
+    ],
+    "preferredProtagonist": [
+      "历史人物主角（孔子）",
+      "男性主角（独角戏）"
+    ],
+    "preferredPerspective": [
+      "第三人称限制视角"
+    ],
+    "preferredTone": [
+      "紧张刺激"
+    ],
+    "typicalChapterCount": 50,
+    "styleReferences": [],
+    "dislikes": [],
+    "creationHistory": [
+      {
+        "novelName": "夫子只讲理",
+        "projectPath": "D:/work/novel/夫子只讲理",
+        "chapterCount": 50,
+        "totalWords": 151975,
+        "completedAt": "2026-12-18T10:10:38.759Z"
+      }
+    ]
+  }
+}

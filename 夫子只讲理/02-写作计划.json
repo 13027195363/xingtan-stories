@@ -1,0 +1,714 @@
+{
+  "version": 1,
+  "novelName": "夫子只讲理",
+  "projectPath": "D:/work/novel/夫子只讲理",
+  "totalChapters": 50,
+  "minWordsPerChapter": 3000,
+  "createdAt": "2026-12-18T16:46:27+08:00",
+  "updatedAt": "2026-12-18T10:10:38.759Z",
+  "status": "completed",
+  "writingMode": "serial",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "黑雾里的钟声",
+      "filePath": "第01章-黑雾里的钟声.md",
+      "status": "completed",
+      "wordCount": 3379,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 2,
+      "title": "刑场上的先生",
+      "filePath": "第02章-刑场上的先生.md",
+      "status": "completed",
+      "wordCount": 3313,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 3,
+      "title": "朝堂讲理",
+      "filePath": "第03章-朝堂讲理.md",
+      "status": "completed",
+      "wordCount": 3071,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 4,
+      "title": "乡校",
+      "filePath": "第04章-乡校.md",
+      "status": "completed",
+      "wordCount": 3033,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 5,
+      "title": "校场六艺",
+      "filePath": "第05章-校场六艺.md",
+      "status": "completed",
+      "wordCount": 3022,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 6,
+      "title": "边关试锋",
+      "filePath": "第06章-边关试锋.md",
+      "status": "completed",
+      "wordCount": 3005,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 7,
+      "title": "火烧乡校",
+      "filePath": "第07章-火烧乡校.md",
+      "status": "completed",
+      "wordCount": 3024,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 8,
+      "title": "朔使",
+      "filePath": "第08章-朔使.md",
+      "status": "completed",
+      "wordCount": 3041,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 9,
+      "title": "一夜定乱",
+      "filePath": "第09章-一夜定乱.md",
+      "status": "completed",
+      "wordCount": 3027,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 10,
+      "title": "太师之印",
+      "filePath": "第10章-太师之印.md",
+      "status": "completed",
+      "wordCount": 3040,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 11,
+      "title": "兵临城下",
+      "filePath": "第11章-兵临城下.md",
+      "status": "completed",
+      "wordCount": 3012,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 12,
+      "title": "以礼治军",
+      "filePath": "第12章-以礼治军.md",
+      "status": "completed",
+      "wordCount": 3003,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 13,
+      "title": "夜袭粮营",
+      "filePath": "第13章-夜袭粮营.md",
+      "status": "completed",
+      "wordCount": 3007,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 14,
+      "title": "反间",
+      "filePath": "第14章-反间.md",
+      "status": "completed",
+      "wordCount": 3024,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 15,
+      "title": "城上弓",
+      "filePath": "第15章-城上弓.md",
+      "status": "completed",
+      "wordCount": 3024,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 16,
+      "title": "战后",
+      "filePath": "第16章-战后.md",
+      "status": "completed",
+      "wordCount": 3134,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 17,
+      "title": "邻邦来使",
+      "filePath": "第17章-邻邦来使.md",
+      "status": "completed",
+      "wordCount": 3137,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 18,
+      "title": "棠下之盟",
+      "filePath": "第18章-棠下之盟.md",
+      "status": "completed",
+      "wordCount": 3001,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 19,
+      "title": "巫祝入缯",
+      "filePath": "第19章-巫祝入缯.md",
+      "status": "completed",
+      "wordCount": 3006,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 20,
+      "title": "裂盟",
+      "filePath": "第20章-裂盟.md",
+      "status": "completed",
+      "wordCount": 3001,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 21,
+      "title": "东行琅国",
+      "filePath": "第21章-东行琅国.md",
+      "status": "completed",
+      "wordCount": 3007,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 22,
+      "title": "论利",
+      "filePath": "第22章-论利.md",
+      "status": "completed",
+      "wordCount": 3002,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 23,
+      "title": "大胤京师",
+      "filePath": "第23章-大胤京师.md",
+      "status": "completed",
+      "wordCount": 3076,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 24,
+      "title": "礼法之辩",
+      "filePath": "第24章-礼法之辩.md",
+      "status": "completed",
+      "wordCount": 3015,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 25,
+      "title": "太庙暗格",
+      "filePath": "第25章-太庙暗格.md",
+      "status": "completed",
+      "wordCount": 3007,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 26,
+      "title": "岐国铁狱",
+      "filePath": "第26章-岐国铁狱.md",
+      "status": "completed",
+      "wordCount": 3049,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 27,
+      "title": "铁狱论礼",
+      "filePath": "第27章-铁狱论礼.md",
+      "status": "completed",
+      "wordCount": 3076,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 28,
+      "title": "法家之信",
+      "filePath": "第28章-法家之信.md",
+      "status": "completed",
+      "wordCount": 3000,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 29,
+      "title": "神女",
+      "filePath": "第29章-神女.md",
+      "status": "completed",
+      "wordCount": 3002,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 30,
+      "title": "天命的裂缝",
+      "filePath": "第30章-天命的裂缝.md",
+      "status": "completed",
+      "wordCount": 3005,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 31,
+      "title": "四方会盟",
+      "filePath": "第31章-四方会盟.md",
+      "status": "completed",
+      "wordCount": 3034,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 32,
+      "title": "掀桌",
+      "filePath": "第32章-掀桌.md",
+      "status": "completed",
+      "wordCount": 3027,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 33,
+      "title": "君侯的剑",
+      "filePath": "第33章-君侯的剑.md",
+      "status": "completed",
+      "wordCount": 3005,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 34,
+      "title": "残简",
+      "filePath": "第34章-残简.md",
+      "status": "completed",
+      "wordCount": 3000,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 35,
+      "title": "叛臣归来",
+      "filePath": "第35章-叛臣归来.md",
+      "status": "completed",
+      "wordCount": 3009,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 36,
+      "title": "朔军南下",
+      "filePath": "第36章-朔军南下.md",
+      "status": "completed",
+      "wordCount": 3014,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 37,
+      "title": "大营夜辩",
+      "filePath": "第37章-大营夜辩.md",
+      "status": "completed",
+      "wordCount": 3017,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 38,
+      "title": "死地",
+      "filePath": "第38章-死地.md",
+      "status": "completed",
+      "wordCount": 3011,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 39,
+      "title": "饥年",
+      "filePath": "第39章-饥年.md",
+      "status": "completed",
+      "wordCount": 3131,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 40,
+      "title": "丧家之犬",
+      "filePath": "第40章-丧家之犬.md",
+      "status": "completed",
+      "wordCount": 3014,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 41,
+      "title": "杏坛",
+      "filePath": "第41章-杏坛.md",
+      "status": "completed",
+      "wordCount": 3024,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 42,
+      "title": "礼义之师",
+      "filePath": "第42章-礼义之师.md",
+      "status": "completed",
+      "wordCount": 3008,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 43,
+      "title": "澄水",
+      "filePath": "第43章-澄水.md",
+      "status": "completed",
+      "wordCount": 3008,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 44,
+      "title": "九鼎与太史",
+      "filePath": "第44章-九鼎与太史.md",
+      "status": "completed",
+      "wordCount": 3072,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 45,
+      "title": "围城",
+      "filePath": "第45章-围城.md",
+      "status": "completed",
+      "wordCount": 3000,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 46,
+      "title": "缯侯",
+      "filePath": "第46章-缯侯.md",
+      "status": "completed",
+      "wordCount": 3003,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 47,
+      "title": "决战",
+      "filePath": "第47章-决战.md",
+      "status": "completed",
+      "wordCount": 3014,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 48,
+      "title": "君子之射",
+      "filePath": "第48章-君子之射.md",
+      "status": "completed",
+      "wordCount": 3014,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 49,
+      "title": "归门",
+      "filePath": "第49章-归门.md",
+      "status": "completed",
+      "wordCount": 3020,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    },
+    {
+      "chapterNumber": 50,
+      "title": "有朋自远方来",
+      "filePath": "第50章-有朋自远方来.md",
+      "status": "completed",
+      "wordCount": 3007,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T10:10:20.605Z"
+      }
+    }
+  ],
+  "totalWordCount": 151975
+}
