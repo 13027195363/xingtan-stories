@@ -17,6 +17,7 @@ xingtan-stories/
 ├── LICENSE                    # 许可协议
 ├── CONTRIBUTING.md            # 反馈与贡献指南
 ├── .gitignore
+├── AGENTS.md                  # 给 AI 助手的项目规范
 ├── 夫子只讲理/                # 作品一：《夫子只讲理》
 │   ├── README.md              # 作品说明与章节目录
 │   ├── 00-人物档案.md          # 主要人物设定
