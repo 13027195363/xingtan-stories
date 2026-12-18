@@ -1,0 +1,713 @@
+{
+  "version": 1,
+  "novelName": "深圳最后的庄子",
+  "projectPath": "./.chinese-novelist/20261218-201353-深圳最后的庄子",
+  "totalChapters": 50,
+  "minWordsPerChapter": 2200,
+  "createdAt": "2026-12-18T20:13:53+08:00",
+  "updatedAt": "2026-12-18T14:05:43.831Z",
+  "status": "completed",
+  "writingMode": "serial",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "蝴蝶停在折叠床上",
+      "filePath": "第01章-蝴蝶停在折叠床上.md",
+      "status": "completed",
+      "wordCount": 3920,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 2,
+      "title": "末位沟通",
+      "filePath": "第02章-末位沟通.md",
+      "status": "completed",
+      "wordCount": 2257,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 3,
+      "title": "漆园的第一个早晨",
+      "filePath": "第03章-漆园的第一个早晨.md",
+      "status": "completed",
+      "wordCount": 2485,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 4,
+      "title": "庖丁解牛",
+      "filePath": "第04章-庖丁解牛.md",
+      "status": "completed",
+      "wordCount": 2260,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 5,
+      "title": "深圳最松弛的男人",
+      "filePath": "第05章-深圳最松弛的男人.md",
+      "status": "completed",
+      "wordCount": 2225,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 6,
+      "title": "他不知道的事",
+      "filePath": "第06章-他不知道的事.md",
+      "status": "completed",
+      "wordCount": 2269,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 7,
+      "title": "朝三暮四",
+      "filePath": "第07章-朝三暮四.md",
+      "status": "completed",
+      "wordCount": 2225,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 8,
+      "title": "十七分",
+      "filePath": "第08章-十七分.md",
+      "status": "completed",
+      "wordCount": 2514,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 9,
+      "title": "账",
+      "filePath": "第09章-账.md",
+      "status": "completed",
+      "wordCount": 2273,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 10,
+      "title": "鼓盆而歌",
+      "filePath": "第10章-鼓盆而歌.md",
+      "status": "completed",
+      "wordCount": 2317,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 11,
+      "title": "三十七单",
+      "filePath": "第11章-三十七单.md",
+      "status": "completed",
+      "wordCount": 2283,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 12,
+      "title": "宋君",
+      "filePath": "第12章-宋君.md",
+      "status": "completed",
+      "wordCount": 2236,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 13,
+      "title": "濠梁之辩",
+      "filePath": "第13章-濠梁之辩.md",
+      "status": "completed",
+      "wordCount": 2236,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 14,
+      "title": "巷口的猫",
+      "filePath": "第14章-巷口的猫.md",
+      "status": "completed",
+      "wordCount": 2584,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 15,
+      "title": "颜的布",
+      "filePath": "第15章-颜的布.md",
+      "status": "completed",
+      "wordCount": 2252,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 16,
+      "title": "少年",
+      "filePath": "第16章-少年.md",
+      "status": "completed",
+      "wordCount": 2428,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 17,
+      "title": "坐一夜",
+      "filePath": "第17章-坐一夜.md",
+      "status": "completed",
+      "wordCount": 2437,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 18,
+      "title": "反向的梦",
+      "filePath": "第18章-反向的梦.md",
+      "status": "completed",
+      "wordCount": 2242,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 19,
+      "title": "无待四点零",
+      "filePath": "第19章-无待四点零.md",
+      "status": "completed",
+      "wordCount": 2235,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 20,
+      "title": "讨说法",
+      "filePath": "第20章-讨说法.md",
+      "status": "completed",
+      "wordCount": 2246,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 21,
+      "title": "惠施来了",
+      "filePath": "第21章-惠施来了.md",
+      "status": "completed",
+      "wordCount": 2222,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 22,
+      "title": "五十二楼",
+      "filePath": "第22章-五十二楼.md",
+      "status": "completed",
+      "wordCount": 2209,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 23,
+      "title": "失联",
+      "filePath": "第23章-失联.md",
+      "status": "completed",
+      "wordCount": 2212,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 24,
+      "title": "饭还没吃完",
+      "filePath": "第24章-饭还没吃完.md",
+      "status": "completed",
+      "wordCount": 2224,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 25,
+      "title": "潮水",
+      "filePath": "第25章-潮水.md",
+      "status": "completed",
+      "wordCount": 2555,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 26,
+      "title": "三分钟",
+      "filePath": "第26章-三分钟.md",
+      "status": "completed",
+      "wordCount": 2365,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 27,
+      "title": "留白",
+      "filePath": "第27章-留白.md",
+      "status": "completed",
+      "wordCount": 2223,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 28,
+      "title": "桥",
+      "filePath": "第28章-桥.md",
+      "status": "completed",
+      "wordCount": 2240,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 29,
+      "title": "上船",
+      "filePath": "第29章-上船.md",
+      "status": "completed",
+      "wordCount": 2224,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 30,
+      "title": "最后的庄子",
+      "filePath": "第30章-最后的庄子.md",
+      "status": "completed",
+      "wordCount": 2576,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 31,
+      "title": "全城重算",
+      "filePath": "第31章-全城重算.md",
+      "status": "completed",
+      "wordCount": 2272,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 32,
+      "title": "提升班",
+      "filePath": "第32章-提升班.md",
+      "status": "completed",
+      "wordCount": 2275,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 33,
+      "title": "陆见深",
+      "filePath": "第33章-陆见深.md",
+      "status": "completed",
+      "wordCount": 2374,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 34,
+      "title": "三百棵树",
+      "filePath": "第34章-三百棵树.md",
+      "status": "completed",
+      "wordCount": 2406,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 35,
+      "title": "阿鲲回来",
+      "filePath": "第35章-阿鲲回来.md",
+      "status": "completed",
+      "wordCount": 2354,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 36,
+      "title": "聘",
+      "filePath": "第36章-聘.md",
+      "status": "completed",
+      "wordCount": 2280,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 37,
+      "title": "曳尾",
+      "filePath": "第37章-曳尾.md",
+      "status": "completed",
+      "wordCount": 2211,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 38,
+      "title": "留白三分钟",
+      "filePath": "第38章-留白三分钟.md",
+      "status": "completed",
+      "wordCount": 2449,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 39,
+      "title": "人味儿",
+      "filePath": "第39章-人味儿.md",
+      "status": "completed",
+      "wordCount": 2219,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 40,
+      "title": "推土机",
+      "filePath": "第40章-推土机.md",
+      "status": "completed",
+      "wordCount": 2262,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 41,
+      "title": "奠基",
+      "filePath": "第41章-奠基.md",
+      "status": "completed",
+      "wordCount": 2236,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 42,
+      "title": "逍遥游",
+      "filePath": "第42章-逍遥游.md",
+      "status": "completed",
+      "wordCount": 2256,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 43,
+      "title": "讲道",
+      "filePath": "第43章-讲道.md",
+      "status": "completed",
+      "wordCount": 2253,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 44,
+      "title": "鼓盆",
+      "filePath": "第44章-鼓盆.md",
+      "status": "completed",
+      "wordCount": 2258,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 45,
+      "title": "梦",
+      "filePath": "第45章-梦.md",
+      "status": "completed",
+      "wordCount": 2230,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 46,
+      "title": "家",
+      "filePath": "第46章-家.md",
+      "status": "completed",
+      "wordCount": 2214,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 47,
+      "title": "无用之地",
+      "filePath": "第47章-无用之地.md",
+      "status": "completed",
+      "wordCount": 2303,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 48,
+      "title": "人生托管",
+      "filePath": "第48章-人生托管.md",
+      "status": "completed",
+      "wordCount": 2284,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 49,
+      "title": "告别",
+      "filePath": "第49章-告别.md",
+      "status": "completed",
+      "wordCount": 2232,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    },
+    {
+      "chapterNumber": 50,
+      "title": "最后的庄子",
+      "filePath": "第50章-最后的庄子.md",
+      "status": "completed",
+      "wordCount": 2450,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-18T14:05:47.972Z"
+      }
+    }
+  ]
+}
