@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "novelName": "盐田潮未至",
+  "projectPath": "./盐田潮未至",
+  "totalChapters": 20,
+  "minWordsPerChapter": 2200,
+  "createdAt": "2026-12-19T09:51:11+08:00",
+  "updatedAt": "2026-12-19T09:56:00+08:00",
+  "status": "completed",
+  "writingMode": "serial",
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "title": "潮水退去之后",
+      "filePath": "第01章-潮水退去之后.md",
+      "status": "completed",
+      "wordCount": 2444,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 2,
+      "title": "六十七天",
+      "filePath": "第02章-六十七天.md",
+      "status": "completed",
+      "wordCount": 2683,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 3,
+      "title": "第一笔本钱",
+      "filePath": "第03章-第一笔本钱.md",
+      "status": "completed",
+      "wordCount": 2627,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 4,
+      "title": "盐田港的规矩",
+      "filePath": "第04章-盐田港的规矩.md",
+      "status": "completed",
+      "wordCount": 2710,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 5,
+      "title": "低价长约",
+      "filePath": "第05章-低价长约.md",
+      "status": "completed",
+      "wordCount": 2510,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 6,
+      "title": "调包",
+      "filePath": "第06章-调包.md",
+      "status": "completed",
+      "wordCount": 2848,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 7,
+      "title": "五月的风",
+      "filePath": "第07章-五月的风.md",
+      "status": "completed",
+      "wordCount": 2418,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 8,
+      "title": "一柜难求",
+      "filePath": "第08章-一柜难求.md",
+      "status": "completed",
+      "wordCount": 2297,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 9,
+      "title": "暗柜",
+      "filePath": "第09章-暗柜.md",
+      "status": "completed",
+      "wordCount": 2361,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 10,
+      "title": "母亲的手术",
+      "filePath": "第10章-母亲的手术.md",
+      "status": "completed",
+      "wordCount": 2358,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 11,
+      "title": "封条",
+      "filePath": "第11章-封条.md",
+      "status": "completed",
+      "wordCount": 2392,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 12,
+      "title": "第一回合",
+      "filePath": "第12章-第一回合.md",
+      "status": "completed",
+      "wordCount": 2482,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 13,
+      "title": "借刀",
+      "filePath": "第13章-借刀.md",
+      "status": "completed",
+      "wordCount": 2443,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 14,
+      "title": "赵鹏的账本",
+      "filePath": "第14章-赵鹏的账本.md",
+      "status": "completed",
+      "wordCount": 2363,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 15,
+      "title": "七月的风",
+      "filePath": "第15章-七月的风.md",
+      "status": "completed",
+      "wordCount": 2403,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 16,
+      "title": "围猎",
+      "filePath": "第16章-围猎.md",
+      "status": "completed",
+      "wordCount": 2220,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 17,
+      "title": "收网",
+      "filePath": "第17章-收网.md",
+      "status": "completed",
+      "wordCount": 2225,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 18,
+      "title": "清算",
+      "filePath": "第18章-清算.md",
+      "status": "completed",
+      "wordCount": 2206,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 19,
+      "title": "团圆饭",
+      "filePath": "第19章-团圆饭.md",
+      "status": "completed",
+      "wordCount": 2217,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    },
+    {
+      "chapterNumber": 20,
+      "title": "未尽之潮",
+      "filePath": "第20章-未尽之潮.md",
+      "status": "completed",
+      "wordCount": 2209,
+      "wordCountPass": true,
+      "retryCount": 0,
+      "validation": {
+        "status": "passed",
+        "issues": [],
+        "checkedAt": "2026-12-19T02:15:26.948Z"
+      }
+    }
+  ]
+}
